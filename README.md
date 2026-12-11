@@ -1,7 +1,7 @@
 ### Personal Projects
 | 프로젝트 | 설명 | 기간 |
 |----------|------|-------|
-|[edgemon](https://zzzplso0.notion.site) | 현장 장비 데이터 수집·이상 탐지 백엔드 | 2026.12.05 - |
+|[edge-monitor](https://zzzplso0.notion.site/edge-monitor?source=copy_link) | 현장 장비 데이터 수집·이상 탐지 백엔드 | 2026.12.05 - 12.13 (1주)|
 |[shipmed](https://zzzplso0.notion.site/shipmed?source=copy_link) | 선박 약품 관리 시스템 | 2026.11.01 - 12.01 (4주)|
 |[tiny-was & mini-spring](https://app.notion.com/p/tiny-was-mini-spring-39af311c823e804fbf50f989513a3269?source=copy_link) | 순수 Java로 WAS와 경량 Spring 프레임워크를 직접 구현 | 2026.06.16 - 07.09 (4주)|
 
