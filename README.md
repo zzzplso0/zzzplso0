@@ -10,6 +10,6 @@
 ### Team Projects
 | 프로젝트 | 설명 | 기간 |
 |----------|------|-------|
-|[mopl](https://island-red-7d8.notion.site/mopl?source=copy_link) | 콘텐츠 평점·큐레이션 및 실시간 같이 보기를 제공하는 소셜 플랫폼 | 2026.04.29 - 06.12 (6주)|
-|[deokhugam](https://island-red-7d8.notion.site/deokhugam?source=copy_link) | 도서 이미지 OCR과 ISBN 매칭 기반의 독서 커뮤니티 | 2026.02.27 - 03.23 (4주)|
-|[HR Bank](https://island-red-7d8.notion.site/HR-Bank?source=copy_link) | Batch 기반 인적 자원 데이터 백업 및 관리 시스템 | 2026.01.20 - 01.29 (10일)|
+|[mopl](https://zzzplso0.notion.site/mopl?source=copy_link) | 콘텐츠 평점·큐레이션 및 실시간 같이 보기를 제공하는 소셜 플랫폼 | 2026.04.29 - 06.12 (6주)|
+|[deokhugam](https://zzzplso0.notion.site/deokhugam?source=copy_link) | 도서 이미지 OCR과 ISBN 매칭 기반의 독서 커뮤니티 | 2026.02.27 - 03.23 (4주)|
+|[HR Bank](https://zzzplso0.notion.site/HR-Bank?source=copy_link) | Batch 기반 인적 자원 데이터 백업 및 관리 시스템 | 2026.01.20 - 01.29 (10일)|
